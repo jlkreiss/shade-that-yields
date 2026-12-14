@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Shade That Yields — mechanism concept / principe</title><desc id="d">A separate link disconnects a hot actuator from the shaded arm. Its return spring can then close the arm. Keep it disconnected until cold manual reset.</desc>
+<rect width="1000" height="520" fill="#192526"/><g fill="#f3f1e7" font-family="sans-serif"><text x="34" y="52" font-size="32" font-weight="bold">SHADE THAT YIELDS · L’OMBRE AUTONOME</text><text x="35" y="82" font-size="16">v0.1 · Principle only, not to scale / Schéma de principe, non coté</text>
+<text x="48" y="140" font-size="22">1 · Hot, link engaged / Chaud, liaison engagée</text><text x="530" y="140" font-size="22">2 · Tripped / Débrayé</text>
+<text x="52" y="225" font-size="16">Wax / Cire</text><text x="201" y="225" font-size="16">Link / Liaison</text><text x="520" y="225" font-size="16">Rod stays out / Tige sortie</text>
+<text x="50" y="420" font-size="16">Return spring acts on the arm, not on the rod.</text><text x="50" y="447" font-size="16">Le ressort agit sur le bras, pas sur la tige.</text>
+<text x="520" y="420" font-size="16">Link stays open until manual cold reset.</text><text x="520" y="447" font-size="16">Réarmement manuel, à froid uniquement.</text></g>
+<path d="M500 110V470" stroke="#688280" stroke-width="2"/>
+<g fill="none" stroke="#f6c56a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="247" width="90" height="48" rx="8"/><path d="M138 271H206M210 257h45v28h-45zM255 271h70"/><rect x="528" y="247" width="90" height="48" rx="8"/><path d="M618 271H687M692 271l45 48" stroke-dasharray="9 10"/></g>
+<g fill="none" stroke="#81d3c4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M320 341L395 232L458 232M800 341V222"/><circle cx="320" cy="341" r="9"/><circle cx="800" cy="341" r="9"/><path d="M335 331l11 8 10-13 9 10 10-13 8 4M811 339l12 10 10-10 10 11 10-10 10 7" stroke-width="3"/></g>
+<path d="M745 258Q775 238 791 241M784 233l8 8-9 10" fill="none" stroke="#f0e2c3" stroke-width="3"/>
+<g fill="#f3f1e7" font-family="sans-serif" font-size="15"><text x="346" y="208">Arm / Bras</text><text x="817" y="260">Arm closed</text><text x="817" y="284">Bras fermé</text><text x="695" y="350">Gap / Jeu</text></g></svg>
